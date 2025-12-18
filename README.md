@@ -4,23 +4,6 @@ Codebase for *BRIDG-Q: Barren-Plateau-Resilient Initialization with Data-Aware L
 
 ---
 
-## Pipeline in main.py
-
-1. **Loads AgentQ outputs** (circuits + Hamiltonians)
-2. **Strips LLM parameters**
-3. **Initializes parameters** using:
-
-   * AgentQ (baseline)
-   * Random / Uniform
-   * Beta-Bayes (pure)
-   * Beta-Uniform mixture
-   * Beta-Stratified
-4. **Runs VQE** with early stopping
-5. **Stores per-instance checkpoints**
-6. **Aggregates paired results**, including an oracle “Beta-Best” upper bound
-
----
-
 ## Files
 
 * `main.py`
@@ -28,24 +11,6 @@ Codebase for *BRIDG-Q: Barren-Plateau-Resilient Initialization with Data-Aware L
 
 * `comparison_vs_benchmark.py`
   Aggregates checkpoints into paired metrics and summary tables (incl. oracle) 
-
----
-
-## Requirements
-
-* Python ≥ 3.9
-* `pennylane`, `numpy`, `scipy`, `torch`, `matplotlib`
-
----
-
-## Input
-
-* `quantum_circuits_output_1.json`
-  AgentQ output containing:
-
-  * OpenQASM circuits
-  * Cost Hamiltonians
-  * Exact energies
 
 ---
 
