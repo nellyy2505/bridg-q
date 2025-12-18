@@ -1,0 +1,12 @@
+{
+  "dataset": "agentq_maxflow",
+  "agentq_json": "quantum_circuits_output_1.json",
+  "agentq_sample_index": 0,
+  "agentq_beta_source": "both",
+  "qubits": [4, 5, 6 ,7, 8],
+  "optimizer": "adam",
+  "init": "beta_bayes",
+  "layers": 1,
+  "lr": 0.01,
+  "iters": 500
+}
